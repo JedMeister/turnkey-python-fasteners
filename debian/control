@@ -22,18 +22,26 @@ Build-Depends-Indep:
  python3-pytest-xdist,
  python3-sphinx-rtd-theme,
  python3-testtools,
+Build-Conflicts: python3-fasteners
 Standards-Version: 4.1.0
 Vcs-Browser: https://salsa.debian.org/openstack-team/python/python-fasteners
-Vcs-Git: https://salsa.debian.org/openstack-team/python/python-fasteners.git
+Vcs-Git: https://github.com/turnkeylinux/python-fasteners.git
 Homepage: https://github.com/harlowja/fasteners
 
-Package: python3-fasteners
+Package: tkl-python3-fasteners
 Architecture: all
 Depends:
  python3-monotonic,
  ${misc:Depends},
  ${python3:Depends},
-Description: provides useful locks - Python 3.x
+Conflicts: python3-fasteners
+Description: provides useful locks - Python 3.x (TKL backport)
+ This package is a backport if v0.19 from testing (forky) by Turnkey Linux
+ It is intended only as a build dependency for tklbam-duplicity (>= 0.19).
+ .
+ For general useage, please install python3-fasteners (v0.18) from stable
+ (trixie).
+ .
  Fasteners is a Python package that provides useful locks. It includes locking
  decorator (that acquires instance objects lock(s), acquires on method entry
  and releases on method exit), reader-writer locks, inter-process locks and

@@ -1,3 +1,11 @@
+***TurnKey Linux backport of python-fasteners v0.19-2 from Debian testing***
+
+***only intended as a build dependency of tklbam-boto3***
+
+***unless you explictly require python-fasteners v0.19, install python3-fasteners (v0.18) from stable***
+
+***Debian package source: https://salsa.debian.org/openstack-team/python/python-fasteners***
+
 Fasteners
 =========
 
